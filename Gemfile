@@ -31,7 +31,7 @@ gem "rack-cors"
 
 gem 'aasm', '~> 5.5'
 gem 'blueprinter', '~> 1.1', '>= 1.1.2'
-gem 'concurrent-ruby', '1.3.4'
+gem 'concurrent-ruby', '1.3.5'
 gem 'devise', '~> 4.9', '>= 4.9.4'
 gem 'devise-jwt', '~> 0.12.1'
 #gem 'discard', '~> 1.4'
